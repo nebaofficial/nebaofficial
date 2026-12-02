@@ -4,10 +4,6 @@
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=36BCF7&center=true&vCenter=true&width=650&lines=Full-Stack+Software+Developer;Backend+Developer+%7C+FastAPI;AI+%26+Machine+Learning+Enthusiast;Building+Scalable+Software+Solutions" alt="Typing SVG" />
 </p>
 
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=nebaofficial&label=Profile%20Views&color=36BCF7&style=flat" alt="Profile Views" />
-</p>
-
 ### Full-Stack Software Developer | AI & Machine Learning Enthusiast
 
 📍 Hawassa, Ethiopia  
@@ -91,9 +87,6 @@ I enjoy exploring the engineering behind modern applications, designing efficien
 
 ---
 
-## 📈 Contribution Activity
-
-<p align="center">   <img     src="[https://github-readme-activity-graph.vercel.app/graph?username=nebaofficial&theme=tokyo-night&hide_border=true&area=true](https://github-readme-activity-graph.vercel.app/graph?username=nebaofficial\&theme=tokyo-night\&hide_border=true\&area=true)"     alt="Nebil's GitHub Contribution Activity Graph"     width="100%"   /> </p>
 
 
 ## 🐍 Contribution Snake
