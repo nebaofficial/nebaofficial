@@ -76,10 +76,7 @@ I enjoy exploring the engineering behind modern applications, designing efficien
 
 ## 📊 GitHub Analytics
 
-<p align="center">
-  <img height="180" src="https://github-readme-stats.vercel.app/api?username=nebaofficial&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" alt="GitHub Stats" />
-  <img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=nebaofficial&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages" />
-</p>
+
 
 <p align="center">
   <img src="https://streak-stats.demolab.com?user=nebaofficial&theme=tokyonight&hide_border=true" width="70%" alt="GitHub Streak" />
