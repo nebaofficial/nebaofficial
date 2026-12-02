@@ -1,88 +1,107 @@
 # 👋 Hi, I'm Nebil Kebede
 
+\<p align="center">
+&#x20; \<img src="[https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=36BCF7&center=true&vCenter=true&width=650&lines=Full-Stack+Software+Developer;Backend+Developer+%7C+FastAPI;AI+%26+Machine+Learning+Enthusiast;Building+Scalable+Software+Solutions](https://readme-typing-svg.demolab.com?font=Fira+Code\&weight=600\&size=22\&pause=1000\&color=36BCF7\&center=true\&vCenter=true\&width=650\&lines=Full-Stack+Software+Developer;Backend+Developer+%7C+FastAPI;AI+%26+Machine+Learning+Enthusiast;Building+Scalable+Software+Solutions)" />
+\</p>
 
-📍 Hawassa, Ethiopia  
-💻 Information Systems Student | Full-Stack Developer  
-🚀 Student Innovator | Startup Founder  
+\<p align="center">
+&#x20; \<img src="[https://komarev.com/ghpvc/?username=nebaofficial&label=Profile%20Views&color=36BCF7&style=flat](https://komarev.com/ghpvc/?username=nebaofficial\&label=Profile%20Views\&color=36BCF7\&style=flat)" />
+\</p>
 
----
+### Full-Stack Software Developer | AI & Machine Learning Enthusiast
 
-## 🧠 About Me
-
-🎓 Information Systems student at Hawassa University  
-🚀 Student Innovator at HU-TBIC  
-💡 Founder building impact-driven agritech solutions  
-🏗️ Developer of industry-linked capstone projects  
-📈 Seeking structured internship opportunities in AI-driven and Full-Stack Development environments 
-
-I enjoy building scalable systems that solve real-world problems using responsible and ethical technology.
+📍 Hawassa, Ethiopia
+🎓 Information Systems Student at Hawassa University
 
 ---
 
-## 🚀 Projects
+## 🚀 About Me
 
-### 🏠 Homie – Smart Housing Platform  
-*Safaricom Industry-Linked Capstone Project*
+I'm an Information Systems student and software developer passionate about engineering reliable, scalable, and practical software solutions.
 
-- Full-stack housing platform  
-- Authentication & secure access  
-- Listings management system  
-- Responsive user interface  
+- 💻 Building modern web applications.
+- ⚙️ Developing backend systems and RESTful APIs.
+- 🐍 Working with Python, FastAPI, and PostgreSQL.
+- 🎨 Creating responsive interfaces with React and JavaScript.
+- 🤖 Exploring Artificial Intelligence and Machine Learning.
+- 📊 Learning data analysis and intelligent application development.
 
-### 🌱 AgriLink – Agritech Startup  
-*HU-TBIC | Ongoing*
-
-- Farmer–buyer connectivity platform  
-- Market transparency solution  
-- Developed under incubation & mentorship  
+I believe in understanding the fundamentals of engineering, writing maintainable code, and continuously improving through practical experience.
 
 ---
 
-## 🛠 Tech Stack
+## 🛠️ Technical Skills
 
-### 💻 Languages
-![C++](https://img.shields.io/badge/C++-000000?style=for-the-badge&logo=cplusplus)
-![JavaScript](https://img.shields.io/badge/JavaScript-000000?style=for-the-badge&logo=javascript)
+**Languages**
 
-### 🎨 Frontend
-!![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react)
-![JavaScript](https://img.shields.io/badge/JavaScript-000000?style=for-the-badge&logo=javascript)
-![CSS3](https://img.shields.io/badge/CSS3-000000?style=for-the-badge&logo=css3)
-![Vite](https://img.shields.io/badge/Vite-000000?style=for-the-badge&logo=vite)
 
-### ⚙ Backend
-![Node.js](https://img.shields.io/badge/Node.js-000000?style=for-the-badge&logo=node.js)
-![Express](https://img.shields.io/badge/Express-000000?style=for-the-badge&logo=express)
-![JWT](https://img.shields.io/badge/JWT-000000?style=for-the-badge)
-![REST API](https://img.shields.io/badge/REST_API-000000?style=for-the-badge)
+\
 
-### 🗄 Database
-![MySQL](https://img.shields.io/badge/MySQL-000000?style=for-the-badge&logo=mysql)
-![Firebase](https://img.shields.io/badge/Firebase%20Firestore-000000?style=for-the-badge&logo=firebase)
-![Firebase Auth](https://img.shields.io/badge/Firebase%20Auth-000000?style=for-the-badge&logo=firebase)
 
-### 🧰 Tools
-![Git](https://img.shields.io/badge/Git-000000?style=for-the-badge&logo=git)
-![GitHub](https://img.shields.io/badge/GitHub-000000?style=for-the-badge&logo=github)
+**Frontend**
+
+
+
+\
+
+
+**Backend**
+
+
+\
+
+
+**Databases**
+
+
+\
+
+
+**AI & Data Science**
+
+
+\
+
+
+**Tools**
+
+
+
+\
+
 
 ---
 
+## 🎓 Professional Development
 
+- **ALX Academy** — Six-week professional development program.
+- **YEEP Week** — Innovation and professional development.
+- **Safaricom Capstone** — Industry-linked software development experience.
 
-## 🌍 Professional Development
+---
 
-🏅 ALX Founder 6-Week Academy  
-✔ Entrepreneurship & structured innovation training  
-✔ Strengthened business thinking & execution skills  
+## 📊 GitHub Analytics
+
+\<p align="center">   \<img height="180" src="[https://github-readme-stats.vercel.app/api?username=nebaofficial&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github](https://github-readme-stats.vercel.app/api?username=nebaofficial\&show_icons=true\&theme=tokyonight\&hide_border=true\&rank_icon=github)" />   \<img height="180" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=nebaofficial&layout=compact&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=nebaofficial\&layout=compact\&theme=tokyonight\&hide_border=true)" /> \</p>
+
+\<p align="center">   \<img src="[https://streak-stats.demolab.com?user=nebaofficial&theme=tokyonight&hide_border=true](https://streak-stats.demolab.com?user=nebaofficial\&theme=tokyonight\&hide_border=true)" width="70%" /> \</p>
+
+---
+
+## 📈 Contribution Activity
+
+\<p align="center">   \<img src="[https://github-readme-activity-graph.vercel.app/graph?username=nebaofficial&theme=tokyo-night&hide_border=true&area=true](https://github-readme-activity-graph.vercel.app/graph?username=nebaofficial\&theme=tokyo-night\&hide_border=true\&area=true)" width="100%" /> \</p>
+
+---
+
+## 🐍 Contribution Snake
+
+\<p align="center">   \<picture>     \<source media="(prefers-color-scheme: dark)" srcset="[https://raw.githubusercontent.com/nebaofficial/nebaofficial/output/github-contribution-grid-snake-dark.svg](https://raw.githubusercontent.com/nebaofficial/nebaofficial/output/github-contribution-grid-snake-dark.svg)" />     \<source media="(prefers-color-scheme: light)" srcset="[https://raw.githubusercontent.com/nebaofficial/nebaofficial/output/github-contribution-grid-snake.svg](https://raw.githubusercontent.com/nebaofficial/nebaofficial/output/github-contribution-grid-snake.svg)" />     \<img alt="GitHub contribution snake animation" src="[https://raw.githubusercontent.com/nebaofficial/nebaofficial/output/github-contribution-grid-snake.svg](https://raw.githubusercontent.com/nebaofficial/nebaofficial/output/github-contribution-grid-snake.svg)" />   \</picture> \</p>
 
 ---
 
 ## 📫 Connect With Me
 
-[![Email](https://img.shields.io/badge/Email-000000?style=for-the-badge&logo=gmail)](mailto:nebilkebede29@gmail.com)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-000000?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/nebil-kebede-b44ba238b)
-[![GitHub](https://img.shields.io/badge/GitHub-000000?style=for-the-badge&logo=github)](https://github.com/nebaofficial)
+\<p align="center">   \<a href="[https://github.com/nebaofficial](https://github.com/nebaofficial)">     \<img src="[https://img.shields.io/badge/GitHub-18181B?style=for-the-badge&logo=github](https://img.shields.io/badge/GitHub-18181B?style=for-the-badge\&logo=github)" />   \</a>   \<a href="[https://www.linkedin.com/in/nebil-kebede-b44ba238b](https://www.linkedin.com/in/nebil-kebede-b44ba238b)">     \<img src="[https://img.shields.io/badge/LinkedIn-18181B?style=for-the-badge&logo=linkedin](https://img.shields.io/badge/LinkedIn-18181B?style=for-the-badge\&logo=linkedin)" />   \</a>   \<a href="mailto\:nebilkebede29\@gmail.com">     \<img src="[https://img.shields.io/badge/Email-18181B?style=for-the-badge&logo=gmail](https://img.shields.io/badge/Email-18181B?style=for-the-badge\&logo=gmail)" />   \</a> \</p>
 
----
-
-⭐ Always learning. Always building.
+\<p align="center">   \<b>Building. Learning. Engineering.\</b> \</p>
